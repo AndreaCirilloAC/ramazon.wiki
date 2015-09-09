@@ -2,6 +2,6 @@
 * ~~install.package loop~~
 * ~~update_app function~~
 * ~~package~~
-* test function on .pem extension
-* update app function
-* error handling
+* ~~update app function~~
+* testing
+* windows version ( automatic version detection)
